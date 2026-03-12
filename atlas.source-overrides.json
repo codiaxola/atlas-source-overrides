@@ -1,0 +1,94 @@
+{
+    "description": "Source overrides for this Atlas version",
+    "sources": {
+        "bitbake": {
+            "git-remote": {
+                "branch": "master",
+                "remotes": {
+                    "origin": {
+                        "uri": "https://git.openembedded.org/bitbake"
+                    }
+                },
+                "rev": "master"
+            }
+        },
+        "meta-yocto": {
+            "git-remote": {
+                "branch": "whinlatter",
+                "remotes": {
+                    "origin": {
+                        "uri": "https://git.yoctoproject.org/meta-yocto"
+                    }
+                },
+                "rev": "691ff0fbeab54eceb26d90140d7a8f672532235b"
+            }
+        },
+        "openembedded-core": {
+            "git-remote": {
+                "branch": "whinlatter",
+                "remotes": {
+                    "origin": {
+                        "uri": "https://git.openembedded.org/openembedded-core"
+                    }
+                },
+                "rev": "96d653f64e6eaa919dd1f62193a5a96f43430dc4"
+            }
+        },
+        "yocto-docs": {
+            "git-remote": {
+                "branch": "whinlatter",
+                "remotes": {
+                    "origin": {
+                        "uri": "https://git.yoctoproject.org/yocto-docs"
+                    }
+                },
+                "rev": "f34c14ce30d74f2c1fc4d7150d1175a6f911a1a3"
+            }
+        },
+        "meta-raspberrypi": {
+            "git-remote": {
+                "branch": "master",
+                "remotes": {
+                    "origin": {
+                        "uri": "https://git.yoctoproject.org/meta-raspberrypi"
+                    }
+                },
+                "rev": "046a23892770accf32776bd16a2bf6ad534f42eb"
+            }
+        },
+        "meta-freescale": {
+            "git-remote": {
+                "branch": "whinlatter",
+                "remotes": {
+                    "origin": {
+                        "uri": "https://git.yoctoproject.org/meta-freescale"
+                    }
+                },
+                "rev": "f9359e6c435fff9ac0d43d44a602e0e5bade9d9d"
+            }
+        },
+        "meta-openembedded": {
+            "git-remote": {
+                "branch": "whinlatter",
+                "remotes": {
+                    "origin": {
+                        "uri": "https://git.openembedded.org/meta-openembedded"
+                    }
+                },
+                "rev": "12fc4c6584e001f89108a6691ccf2028eb05ed5a"
+            }
+        },
+        "meta-rauc": {
+            "git-remote": {
+                "branch": "whinlatter",
+                "remotes": {
+                    "origin": {
+                        "uri": "https://github.com/rauc/meta-rauc"
+                    }
+                },
+                "rev": "1c3b1e2dcfcf2450cd787787bb5138a8435df1f4"
+            }
+        }
+    },
+    "version": "1.0"
+}
